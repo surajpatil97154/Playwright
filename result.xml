@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="3.967388">
+<testsuite name="browsercontext.spec.ts" timestamp="2026-02-28T11:29:38.465Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.567" errors="0">
+<testcase name="check page title" classname="browsercontext.spec.ts" time="2.567">
+</testcase>
+</testsuite>
+</testsuites>
